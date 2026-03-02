@@ -1,0 +1,94 @@
+/**
+ * ATOL Revision Sync - Styles
+ */
+
+/* Conflict Modal */
+.atol-conflict-modal {
+  max-width: 600px;
+}
+
+.atol-conflict-modal h2 {
+  margin-bottom: 10px;
+}
+
+.atol-conflict-item {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 5px;
+}
+
+.atol-conflict-item h4 {
+  margin: 0 0 10px 0;
+  font-family: var(--font-monospace);
+}
+
+.atol-conflict-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.atol-conflict-global {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+  display: flex;
+  gap: 8px;
+}
+
+/* Diff Modal */
+.atol-diff-modal {
+  max-width: 90vw;
+  width: 900px;
+}
+
+.atol-diff-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.atol-diff-local,
+.atol-diff-remote {
+  min-width: 0;
+}
+
+.atol-diff-local h3,
+.atol-diff-remote h3 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.atol-diff-local pre,
+.atol-diff-remote pre {
+  white-space: pre-wrap;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  background-color: var(--background-secondary);
+  padding: 10px;
+  border-radius: 5px;
+  max-height: 400px;
+  overflow: auto;
+  margin: 0;
+}
+
+.atol-diff-close {
+  margin-top: 15px;
+  text-align: right;
+}
+
+/* Sync status ribbon icon */
+.atol-sync-icon.is-syncing {
+  animation: atol-spin 1s linear infinite;
+}
+
+@keyframes atol-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
